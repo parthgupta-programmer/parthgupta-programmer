@@ -214,13 +214,10 @@ An NLP-based classification system that distinguishes spam messages from legitim
 
 ---
 
-<h2 align="center"></h2>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/parthgupta-programmer/parthgupta-programmer/soldiers/soldiers.svg" width="100%" alt="Contribution soldiers"/>
+</p>
 
-<div align="center">
-  
-![soldiers](https://raw.githubusercontent.com/parthgupta-programmer/parthgupta-programmer/output/soldiers.svg)
-
-</div>
 
 ---
 
