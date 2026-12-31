@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=4000&color=00D4FF&center=true&vCenter=true&width=650&lines=Parth+Gupta" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=40&duration=3000&pause=6000&color=F03052&center=true&vCenter=true&width=650&lines=Parth+Gupta" alt="Typing SVG"/>
 </a>
 
 <a href="https://git.io/typing-svg">
@@ -94,7 +94,53 @@ print(me.say_hello())
 <img src="https://img.shields.io/badge/Backend-Flask-orange?style=flat-square"/>
 </p>
 
+
+<h2 align="center">⚔️ CONTRIBUTION BATTLEFIELD</h2>
+
 ---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/parthgupta-programmer/parthgupta-programmer/soldiers/soldiers.svg" width="100%" alt="Contribution soldiers"/>
+</p>
+
+---
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=parthgupta-programmer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthgupta-programmer&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=parthgupta-programmer&theme=tokyonight&hide_border=true&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF"/>
+
+</div>
+
+---
+
+<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=parthgupta-programmer&bg_color=0d1117&color=00d4ff&line=0078ff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+
+</div>
+
+---
+
+<h2 align="center">⏱️ CODING HABITS</h2>
+
+<div align="center">
+  
+<img src="https://raw.githubusercontent.com/parthgupta-programmer/parthgupta-programmer/habits/habits.svg" width="100%" alt="Coding habits"/>
+
+</div>
+
+---
+
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
@@ -188,44 +234,6 @@ An NLP-based classification system that distinguishes spam messages from legitim
 
 ---
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=parthgupta-programmer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthgupta-programmer&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=parthgupta-programmer&theme=tokyonight&hide_border=true&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF"/>
-
-</div>
-
----
-
-<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=parthgupta-programmer&bg_color=0d1117&color=00d4ff&line=0078ff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
-
-</div>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/parthgupta-programmer/parthgupta-programmer/soldiers/soldiers.svg" width="100%" alt="Contribution soldiers"/>
-</p>
-
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/parthgupta-programmer/parthgupta-programmer/habits/habits.svg" width="100%" alt="Coding habits"/>
-</p>
-
----
 
 <h2 align="center">🏆 CERTIFICATIONS & ACHIEVEMENTS</h2>
 
@@ -263,6 +271,10 @@ An NLP-based classification system that distinguishes spam messages from legitim
 
 <a href="https://github.com/parthgupta-programmer">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/parthgprofile/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <!-- Add your LinkedIn URL when ready -->
